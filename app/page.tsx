@@ -1,18 +1,20 @@
 import { NavHeader } from "@/components/layout/NavHeader";
 import { Hero } from "@/components/sections/Hero";
-import { ProjectsSection } from "@/components/sections/ProjectsSection";
 import { BlogSection } from "@/components/sections/BlogSection";
-import { ContactSection } from "@/components/sections/ContactSection";
+import { ContactSection, ExperienceSection, SiteFooter } from "@/components/sections/ContactSection";
+import { ProjectCarousel } from "@/components/sections/ProjectCarousel";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background text-on-background transition-colors duration-300">
+    <div className="min-h-screen bg-background text-foreground">
       <NavHeader />
       <main className="flex flex-col">
         <Hero />
-        <ProjectsSection />
+        <ExperienceSection />
+        <ProjectCarousel />
         <BlogSection />
         <ContactSection />
+        <SiteFooter />
       </main>
     </div>
   );

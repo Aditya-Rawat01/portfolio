@@ -1,28 +1,27 @@
 import type { Metadata } from "next";
-import { Quicksand } from "next/font/google";
+import { Plus_Jakarta_Sans, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { ThemeProvider } from "@/components/theme/ThemeProvider";
 
-const quicksand = Quicksand({
-    variable: "--font-quicksand",
+const jakarta = Plus_Jakarta_Sans({
+    variable: "--font-jakarta",
     subsets: ["latin"],
-    weight: ["500", "600", "700"],
+    weight: ["400", "500", "600", "700"],
 });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 const themeScript = `(function(){try{var t=localStorage.getItem('theme');document.documentElement.classList.toggle('dark',t==='dark');}catch(e){}})();`;
 
 export const metadata: Metadata = {
     metadataBase: new URL("https://ardev.in"),
 
-    title: "Aditya Rawat - Builder",
-    description:
-        "Full Stack Developer focused on scalable backend systems, distributed architectures, and AI-powered applications.",
+    title: "Aditya Rawat — Engineer · Builder · Creator",
+    description: "I learn, I explain, I build, I ship. A portfolio of engineering work and technical explainers by Aditya Rawat.",
 
     openGraph: {
-        title: "Aditya Rawat - Builder",
-        description:
-            "Full Stack Developer focused on scalable backend systems, distributed architectures, and AI-powered applications.",
+        title: "Aditya Rawat — Engineer · Builder · Creator",
+        description: "I learn, I explain, I build, I ship. A portfolio of engineering work and technical explainers by Aditya Rawat.",
         url: "https://ardev.in",
         siteName: "Aditya Rawat",
         images: [
@@ -39,9 +38,8 @@ export const metadata: Metadata = {
 
     twitter: {
         card: "summary_large_image",
-        title: "Aditya Rawat - Builder",
-        description:
-            "Full Stack Developer focused on scalable backend systems, distributed architectures, and AI-powered applications.",
+        title: "Aditya Rawat — Engineer · Builder · Creator",
+        description: "I learn, I explain, I build, I ship.",
         images: ["/og.png"],
     },
 };
@@ -57,7 +55,7 @@ export default function RootLayout({
                 <script dangerouslySetInnerHTML={{ __html: themeScript }} />
             </head>
             <body
-                className={`${quicksand.variable} antialiased bg-background text-on-background`}
+                className={`${jakarta.variable} ${geistMono.variable} antialiased`}
             >
                 <ThemeProvider>{children}</ThemeProvider>
                 <Analytics />
