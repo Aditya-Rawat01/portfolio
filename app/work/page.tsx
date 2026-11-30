@@ -50,7 +50,8 @@ export default function WorkPage() {
                       alt={project.title}
                       fill
                       sizes="(max-width: 960px) 100vw, 960px"
-                      className="object-cover w-full h-full grayscale opacity-90 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 ease-in-out"
+                      quality={90}
+                      className="object-contain w-full h-full grayscale opacity-90 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-500 ease-in-out"
                       priority
                     />
                   </div>

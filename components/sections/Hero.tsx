@@ -26,7 +26,7 @@ export function Hero() {
     <aside className="hero-aside">
       <CopyProfileButton />
       <div className="portrait-placeholder">
-        <Image src="/bw.jpeg" alt="Aditya Rawat, portrait in black and white" fill sizes="(max-width: 560px) 40vw, 280px" priority className="portrait-image" />
+        <Image src="/bw.jpeg" alt="Aditya Rawat, portrait in black and white" fill sizes="(max-width: 767px) calc(100vw - 40px), 390px" quality={90} priority className="portrait-image" />
       </div>
       <div className="context-panel">
         <p className="eyebrow">A little context</p>

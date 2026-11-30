@@ -109,7 +109,7 @@ export function ProjectCarousel() {
       <div className="showcase-progress" aria-hidden="true"><span style={{ transform: `scaleX(${progress})`, transitionDuration: reducedMotion ? "0ms" : "100ms" }} /></div>
       <div className="showcase-main" key={activeProject.id}>
         <div className={`showcase-image showcase-image-${activeProject.id}`}>
-          <Image key={activeProject.id} src={activeProject.image} alt={activeProject.imageAlt} fill sizes="(max-width: 700px) 100vw, 58vw" />
+          <Image key={activeProject.id} src={activeProject.image} alt={activeProject.imageAlt} fill sizes="(max-width: 760px) calc(100vw - 40px), 616px" quality={90} />
         </div>
         <article className="showcase-info" aria-label={`${activeProject.title} project`}>
           <div className="showcase-meta"><span>PROJECT</span><span className="showcase-position">{String(activeIndex + 1).padStart(2, "0")} <i>/</i> {String(showcaseProjects.length).padStart(2, "0")}</span></div>
